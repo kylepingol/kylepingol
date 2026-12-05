@@ -1,16 +1,21 @@
-## Hi there 👋
+# Kyle Pingol
 
-<!--
-**Kairu3452/Kairu3452** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ethical Hacker & IT Specialist | Co-Founder of RemodeX**
 
-Here are some ideas to get you started:
+I'm Kyle Pingol, an ethical hacker and IT specialist from Manila, Philippines. I break systems on purpose so attackers can't.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+
+**Education:** BSIT Cyber Security, FEU Institute of Technology (FEU Tech)
+
+**Work:** Co-Founder of [RemodeX](https://remodex.pro), an IT company building websites, AI agents, automation, cybersecurity and managed IT for businesses. I make sure every client system is secure before it ships.
+
+**Certifications:** Cisco Networking Academy (Ethical Hacker track) and Certiport IT certifications
+
+## Skills
+
+Cybersecurity · Ethical Hacking · Network Security · IT Support · Web Systems · Linux
+
+## Find me
+
+[Website](https://kyle.remodex.pro) · [RemodeX](https://remodex.pro) · [Instagram](https://www.instagram.com/rvr_isekai) · [Facebook](https://www.facebook.com/kyle.ping.l.2025)
